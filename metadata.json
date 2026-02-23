@@ -1,0 +1,7 @@
+{
+  "name": "Time Travel Photo Booth",
+  "description": "Take a photo and travel through time, edit images with AI, and analyze historical photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
